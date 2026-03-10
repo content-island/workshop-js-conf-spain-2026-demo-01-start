@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "content-island": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@content-island/mcp"
+      ],
+      "env": {
+        "CONTENT_ISLAND_ACCESS_TOKEN": "85d04d7ee3d5aa5021da58719a380a71"
+      }
+    }
+  }
+}

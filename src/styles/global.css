@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: dark --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "dark";
+  default: true;
+  color-scheme: dark;
+  --color-base-100: #111111;
+  --color-base-200: #1a1a1a;
+  --color-base-300: #2a2a2a;
+  --color-primary: #f7df20;
+  --color-secondary: #8c8c8c;
+  --color-base-content: #ffffff;
+}
+
+@theme {
+  --color-text-secondary: #8c8c8c;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
