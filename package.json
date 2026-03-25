@@ -13,7 +13,7 @@
     "@tailwindcss/vite": "^4.2.1",
     "astro": "^5.18.0",
     "daisyui": "^5.5.19",
-    "tailwindcss": "^4.2.1"
+    "tailwindcss": "^4.2.2"
   },
   "devDependencies": {
     "prettier": "^3.8.1",
